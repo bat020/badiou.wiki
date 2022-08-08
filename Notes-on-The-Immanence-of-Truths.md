@@ -30,6 +30,26 @@ relationship to past work: completes series started by Theory of the Subject, Be
 
 ## II: Immanence, Finitude, Infinity
 
+### II.1: About the word 'immanence'
+
+on the one hand, there are truths; on the other, a truth is an immanent production in a particular world. "Universal truths are immanent to real worlds because they are created in them." created not by God but by a human subject (personal or impersonal, individual or collective) "in particular worlds, with particular materials".
+
+contra both "there are no universal truths, all is relative" and "truths are eternal, transcendental, external forms", a truth is immanent in three senses:
+
+* it exists within a particular world, ie localised in time and space
+* it is an exception to that world, because it has universal/infinite value
+* it is born by subjects that emerges from its truth procedure
+
+### II.2: About the word 'finitude'
+
+brief survey of contemporary finitist ideology: "the human animal is mortal", being-there-ness implying cultural relativism, the never ending journey towards inaccessible truth, a "class relativism" that can even persist within Marxism...
+
+contra all that, infinity is a "real and required resource", one that "permeates the simplest and most complex thought procedures". what follows is a demonstration: Cantor's theorem proved for the finite and infinite cases, with attention paid to the difference in modes of thought involved.
+
+### II.3: An ontological theorem
+
+
+
 ## III: The Absolute Ontological Referent
 
 ## IV: The Two Possible Ways of Reading this Book
