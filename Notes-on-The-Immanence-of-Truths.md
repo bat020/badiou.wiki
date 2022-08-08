@@ -48,7 +48,11 @@ contra all that, infinity is a "real and required resource", one that "permeates
 
 ### II.3: An ontological theorem
 
+... concerning the finite/infinite. elements of sets as a kind of immanence, "elementary immanence"; subsets of sets, aka parts of that set, as "partitive immanence". Cantor's theorem: there are far more parts than elements. ie the collective resource in infinitely greater in terms of possibilities than the individual resource. works for finite and infinite sets but "there is an absolute difference between the proof of this theorem" between the finite and infinite cases.
 
+### II.4 Proof in the finite case
+
+xxx
 
 ## III: The Absolute Ontological Referent
 
