@@ -26,7 +26,7 @@ contra the first point, "the finite has no being – it is only ever a result" o
 
 a "reversal of the Romantic principle" – rather than attempting to capture the infinite in finite nets, and bring the Idea down to earth, truths extract finitude from the infinite. the latter is clearer and its clarity comes first.
 
-relationship to past work: completes series started by Theory of the Subject, Being and Event, Logics of Worlds. final book addresses the question: "what should be understood by the absoluteness of truth, given that the gods are dead?"
+relationship to past work: completes series started by Theory of the Subject, Being and Event, Logics of Worlds. final book aims to provide a rational answer to the question: "what should be understood by the absoluteness of truth, given that the gods are dead?"
 
 ## II: Immanence, Finitude, Infinity
 
