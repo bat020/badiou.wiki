@@ -14,7 +14,7 @@ The tension between the one and the multiple has been a constant feature of onto
 
 Nevertheless, "there is Oneness" in that the one exists qua operational result: "there is no one, only the count-as-one". A presentation sets forth this thing, one thing, by gathering together a non-one as one, by counting-as-one. The what-was-counted is "retroactively legible therein as anterior to the one", and that posited raw material of presentation is multiple.
 
-So the operation implicit in presentation gathers together a multiple and presents it as one. Badiou terms this operational result, this multiple-counted-as-one, a **consistent multiplicity** – it "hangs together" in the etymological sense of "consist". The implicit multiple prior to this counting, the what-must-have-been-presented, is an **inconsistent multiplicity**. Presentation gathers together inconsistent multiples and presents them as a resulting consistent one.
+So the operation implicit in presentation gathers together a multiple and presents it as one. Badiou terms this operational result, this multiple-counted-as-one, **consistent multiplicity** – it "hangs together" in the etymological sense of "con-sist". The implicit multiple-without-one prior to this counting, the what-must-have-been-presented, is termed **inconsistent multiplicity**. Presentation gathers together an inconsistent multiplicity and presents a resulting consistent one.
 
 
 
