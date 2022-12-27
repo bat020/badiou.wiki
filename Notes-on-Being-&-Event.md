@@ -32,11 +32,23 @@ The ontologies that deny that ontology is a situation, aka **ontologies of prese
 
 The first is the objection mentioned above: being occurs in every situation, so can never present _itself_. Badiou counters that presentation occurs in every situation, and one can in fact set forth a _presentation of presentation_, and ontology is precisely the situation in which presentation itself is presented. It is the "theory of inconsistent multiplicities as such", "the science of the multiple qua multiple".
 
-The second objection is to the viability of an ontology of the multiple: yes presentation counts a multiple as one, but is not this prior multiple, this posited inconsistent multiplicity, itself composed of ones? so how exactly have we escaped the being of the one? Badiou counters that in the ontological situation:
+The second objection is to the viability of an ontology of the multiple: yes presentation counts a multiple as one, but is not this prior multiple, this posited inconsistent multiplicity, itself composed of ones? so how exactly have we escaped the being of the one? and if the count-as-one can be presented, how are we to avoid the being of the one that it results in?
 
-1. The multiple is itself composed from multiples, "every multiple is a multiple of multiples", with no reference to the one.
-2. The count-as-one is the system of conditions through which the multiple-of-multiples can be recognised as such.
+Badiou counters that in the ontological situation he proposes:
 
+1. the multiple is itself composed from multiples, "every multiple is a multiple of multiples", with no reference to the one.
+2. the count-as-one is the system of conditions through which the multiple-of-multiples can be recognised as such.
+
+Badiou notes that the second stipulation (which is necessary to respond to the second objection), has severe consequences: the count-as-one must be a system of conditions, aka an axiom system, that specifies what multiplicity must be without any ontological reliance upon the multiplicities that it encodes. It must be a formal axiom system that assumes nothing about the beings it speaks of beyond their phenomenal interface, ie a protocol of their relations with other beings, ie a protocol of their multiplicity as such.
+
+> Only an axiom system can structure a situation in which what is presented is presentation.
+
+We can present the principles of being-qua-being, aka presentation, as a series of axioms for what multiplicity must be, and this axiomatic as such is indifferent to ontological questions regarding being-qua-being, since it presupposes nothing of the multiplicities of which it speaks beyond their intrinsic regularities as imposed and specified by its declared and formal laws.
+
+This axiomatic authorises the production of certain consistent multiplicities but prohibits the production of others. Specifically it authorises the production of multiples licensed by the axioms, ie the general principles of presentation qua presentation, and prohibits all that cannot be in consequence of these axioms. This austere path is what the ontology of the multiple qua multiple is forced to venture down.
+
+
+    
 
 
 
