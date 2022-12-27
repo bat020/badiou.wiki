@@ -45,7 +45,9 @@ Badiou notes that the second stipulation (which is necessary to respond to the s
 
 We can present the principles of being-qua-being, aka presentation, as a series of axioms for what multiplicity must be, and this axiomatic as such is indifferent to ontological questions regarding being-qua-being, since it presupposes nothing of the multiplicities of which it speaks beyond their intrinsic regularities as imposed and specified by its declared and formal laws.
 
-This axiomatic authorises the production of certain consistent multiplicities but prohibits the production of others. Specifically it authorises the production of multiples licensed by the axioms, ie the general principles of presentation qua presentation, and prohibits all that cannot be in consequence of these axioms. This austere path is what the ontology of the multiple qua multiple is forced to venture down.
+This axiomatic authorises the production of certain consistent multiplicities but prohibits the production of others. Specifically it authorises the production of multiples licensed by the axioms, ie the general principles of presentation qua presentation, and prohibits all that cannot be in consequence of these axioms.
+
+This austere path is what the ontology of the multiple qua multiple, the ontology without one, is forced to venture down.
 
 
     
