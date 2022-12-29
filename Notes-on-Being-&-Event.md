@@ -8,7 +8,7 @@ Badiou starts with a formula:
 
 > What _presents_ itself is essentially multiple, _what_ presents itself is essentially one.
 
-The tension between the one and the multiple has been a constant feature of ontology since its inception. Is being essentially one or is it essentially multiple? Leibniz declares that "what is not _a_ being is not a _being_". Badiou decides the other way: 
+The tension between the one and the multiple has been a constant feature of ontology since its inception. Is being essentially one or is it essentially multiple? Philosophers have typically sided with the one: Leibniz declares that "what is not _a_ being is not a _being_". Badiou goes the other way: 
 
 > The one _is not_.
 
