@@ -8,7 +8,9 @@ Badiou starts with a formula:
 
 > What _presents_ itself is essentially multiple, _what_ presents itself is essentially one.
 
-The tension on display here between the one and the multiple has been a constant and nagging feature of ontology since its inception. Is being essentially one or is it essentially multiple? If we couple being to the one too tightly, the multiple becomes non being, or at least a derivative and inferior version of being. But that confounds the first aspect of presentation: what _presents_ itself is essentially multiple. If we couple being to the multiple instead, the latter aspect of presentation becomes unfathomable: _what_ presents itself is essentially one.
+The tension on display here between the one and the multiple has been a constant and nagging feature of ontology since its inception (cf Plato's Parmenides dialogue, the focus of Meditation 2).
+
+Is being essentially one or is it essentially multiple? If we couple being to the one too tightly, the multiple becomes non being, or at least a derivative and inferior version of being. But that confounds the first aspect of presentation: what _presents_ itself is essentially multiple. If we couple being to the multiple instead, the latter aspect of presentation becomes unfathomable: _what_ presents itself is essentially one.
 
 Faced with this metaphysical chicken-and-egg problem, philosophers have typically sided with tying being to the one: Leibniz declares that "what is not _a_ being is not a _being_" ["ce qui n'est pas _un_ être n'est pas un _être_"]. Badiou goes the other way: 
 
