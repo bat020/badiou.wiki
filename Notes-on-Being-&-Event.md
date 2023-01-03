@@ -8,15 +8,21 @@ Badiou starts with a formula:
 
 > What _presents_ itself is essentially multiple, _what_ presents itself is essentially one.
 
-The tension between the one and the multiple has been a constant feature of ontology since its inception. Is being essentially one or is it essentially multiple? Philosophers have typically sided with the one: Leibniz declares that "what is not _a_ being is not a _being_". Badiou goes the other way: 
+The tension on display here between the one and the multiple has been a constant and nagging feature of ontology since its inception. Is being essentially one or is it essentially multiple? If we couple being to the one too tightly, the multiple becomes non being, or at least a derivative and inferior version of being. But that confounds the first aspect of presentation: what _presents_ itself is essentially multiple. If we couple being to the multiple instead, the latter aspect of presentation becomes unfathomable: _what_ presents itself is essentially one.
+
+Faced with this metaphysical chicken-and-egg problem, philosophers have typically sided with tying being to the one: Leibniz declares that "what is not _a_ being is not a _being_" ["ce qui n'est pas _un_ être n'est pas un _être_"]. Badiou goes the other way: 
 
 > The one _is not_.
 
-Nevertheless, "there is Oneness" in that the one exists qua operational result: "there is no one, only the count-as-one". A presentation sets forth this thing, one thing, by gathering together a non-one as one, by counting-as-one. The what-was-counted is "retroactively legible therein as anterior to the one", and that posited raw material of presentation is multiple.
+There are two qualifications to this, however.
 
-So the operation implicit in presentation gathers together a multiple and presents it as one.
+* The one is not, but "there is Oneness" ["il y'a de l'Un"] in that the one exists qua operational result: "there is no one, only the count-as-one". A presentation sets forth this thing, one thing, by gathering together a non-one as one, by counting-as-one. The what-was-counted is "retroactively legible therein as anterior to the one", and that posited raw material of presentation is multiple.
 
-Badiou terms this operational result, this multiple-counted-as-one, **consistent multiplicity** – it "hangs together" in the etymological sense of "con-sist". The implicit multiple-without-one prior to this counting, the what-must-have-been-presented, is termed **inconsistent multiplicity**. Presentation gathers together an inconsistent multiplicity and results in a consistent multiplicity, a multiple counted as one.
+* The non-being of the one does not imply the being of the multiple: "Strictly speaking, being is not multiple either: being is only multiple insofar as it occurs [advient] in presentation. Being is neither one nor multiple." 
+
+So the operation of presentation gathers together a multiple and presents it as one.
+
+Badiou terms this operational result, this multiple-counted-as-one, **consistent multiplicity** – it "hangs together" in the etymological sense of "con-sist". The implicit multiple-without-one prior to this counting, the what-must-have-been-presented, is termed **inconsistent multiplicity**. Presentation gathers together an inconsistent multiplicity and renders a consistent multiplicity, a multiple counted as one.
 
 ### Ontology is a situation
 
@@ -37,7 +43,7 @@ The second objection concerns the status of the count-as-one operator. if the co
 1. the multiple is itself composed from multiples, "every multiple is a multiple of multiples", with no reference to the one.
 2. the count-as-one is the system of conditions through which the multiple-of-multiples can be recognised as such.
 
-The second stipulation has severe consequences: the count-as-one must be a system of conditions, aka an axiom system, that specifies what multiplicity must be without any ontological reliance upon or presupposition of the multiplicities that it structures. It must be a formal axiom system that assumes nothing about the beings it speaks of beyond their phenomenal interface, so to speak – a protocol of their relations with other beings, ie a protocol of their multiplicity as such.
+The second stipulation has severe consequences: the count-as-one must be a system of conditions, aka an axiom system, that specifies what multiplicity must be without any ontological reliance upon or presupposition of the multiplicities that it structures. It must be a formal axiom system that assumes nothing about the beings it speaks of beyond their phenomenal interface, so to speak – a protocol of their relations of composition with other beings, ie a protocol of their multiplicity as such.
 
 > Only an axiom system can structure a situation in which what is presented is presentation.
 
