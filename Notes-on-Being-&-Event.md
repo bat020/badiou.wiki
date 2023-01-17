@@ -57,6 +57,14 @@ This axiomatic authorises the production of certain consistent multiplicities, b
 
 This austere path is what any ontology of the multiple qua multiple, any ontology without one, any ontology of presentation, is forced to venture down. Such an ontology must necessarily be a "regulated game of the multiple" that presents the "absolute form of presentation", aka "the mode in which being proposes itself to any access".
 
+## Meditation 2: Plato
+
+We start with a quote:
+
+> If the one is not, nothing is. – _Parmenides_
+
+What follows is a reading and commentary upon the closing sections of Plato's Parmenides dialogue, an infamously dense and mysterious text. The sections we consider all fall under the hypothesis "the one is not", and derive a variety of consequences from this that taken together seem paradoxical. All this is set out by the elderly Parmenides to the young Socrates. 
+
 
 
 
