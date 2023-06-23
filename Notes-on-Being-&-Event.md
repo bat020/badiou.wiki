@@ -32,7 +32,7 @@ What form could ontology (aka the discourse on being qua being) take, given the 
 
 > Ontology, if it exists, is a situation.
 
-Badiou notes that philosophical ontology has tended to reject this conclusion: it typically argues that the being-ness common to all presentation is not itself something that can be presented by a situation. Plato, for instance, declares that the Idea of the Good is intelligible yet beyond substance, ie unpresentable. Badiou, in contrast, says:
+Again, Badiou notes that the tradition of philosophical ontology has tended to reject this conclusion: it typically argues that the being-ness common to all presentation is not itself something that can be presented by a situation. Plato, for instance, declares that the Idea of the Good is intelligible yet beyond substance, ie unpresentable. Badiou, in contrast, says:
 
 > I will maintain, and it is the wager of this book, that _ontology is a situation_.
 
