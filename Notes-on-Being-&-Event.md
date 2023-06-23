@@ -28,7 +28,7 @@ Badiou terms this operational result, this multiple-counted-as-one, **consistent
 
 ### Ontology is a situation
 
-What form could ontology (aka the discourse on being qua being) take, given the above? There is nothing but situations, so therefore:
+What form could ontology (aka the discourse on being qua being) take, given the above? It would have to state: there is nothing but situations, so therefore:
 
 > Ontology, if it exists, is a situation.
 
