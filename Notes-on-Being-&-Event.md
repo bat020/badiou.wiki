@@ -22,7 +22,7 @@ There are two qualifications to this, however.
 
 * The non-being of the one does not imply the being of the multiple: "Strictly speaking, being is not multiple either: being is only multiple insofar as it occurs [advient] in presentation. Being is neither one nor multiple." 
 
-So the operation of presentation gathers together a multiple and presents it as one.
+Strictly speaking, being is the operation of presentation that gathers together a multiple and presents it as one.
 
 Badiou terms this operational result, this multiple-counted-as-one, **consistent multiplicity** – it hangs together in the etymological sense of "con-sist". The implicit multiple-without-one prior to this counting, the what-must-have-been-presented, is termed **inconsistent multiplicity**. Presentation gathers together inconsistent multiplicity and renders it as a consistent multiplicity, a multiple counted as one.
 
