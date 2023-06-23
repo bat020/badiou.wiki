@@ -18,7 +18,7 @@ Faced with this metaphysical chicken-and-egg problem, philosophers have typicall
 
 There are two qualifications to this, however.
 
-* The one is not, but "_there is_ Oneness" ["_il y a_ de l'Un"] – the one exists qua **operational result**: "there is no one, only the count-as-one". A presentation sets forth this thing, one thing, by gathering together a non-one as one, by counting-as-one. The what-was-counted is "retroactively legible therein as anterior to the one", and that posited raw material of presentation is multiple.
+* The one is not, but "_there is_ Oneness" ["_il y a_ de l'Un"] – the one exists qua **operational result**: "there is no one, only the count-as-one". A presentation sets forth this one – aka this **situation** –, by gathering together a non-one as one, by counting-as-one. The what-was-counted is "retroactively legible therein as anterior to the one", and that posited raw material of presentation is multiple.
 
 * The non-being of the one does not imply the being of the multiple: "Strictly speaking, being is not multiple either: being is only multiple insofar as it occurs [advient] in presentation. Being is neither one nor multiple." 
 
